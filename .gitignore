@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+.venv_wsl/
+venv/
+
+# Python caches & temporary directories
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.keras_tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Duplicate raw CSV/text files at root (canonical copies live inside data/)
+/day.csv
+/hour.csv
+/Readme.txt
+
+# Large model artifact (>100 MB GitHub limit; regenerate via `python src/train_random_forest.py`)
+models/random_forest.joblib
+models/_tmp_*.keras

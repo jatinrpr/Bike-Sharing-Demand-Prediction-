@@ -1,0 +1,10 @@
+Model,Split,MAE,RMSE,RMSLE
+Linear Regression,Train,50.88,70.73,1.0635
+Linear Regression,Validation,99.13,123.38,1.0065
+Linear Regression,Test,89.85,121.08,1.0191
+Decision Tree,Train,16.06,27.26,0.2424
+Decision Tree,Validation,57.06,86.24,0.3901
+Decision Tree,Test,63.38,91.38,0.532
+ANN (Keras),Train,19.06,30.21,0.3922
+ANN (Keras),Validation,43.18,62.62,0.4398
+ANN (Keras),Test,58.9,80.71,0.6591

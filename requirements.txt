@@ -1,0 +1,21 @@
+# Core data manipulation and numerical computing
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Machine Learning (Linear Regression, Decision Tree, pipelines, preprocessing, metrics)
+# Pinned for broad Windows/Python 3.13 wheel compatibility
+scikit-learn==1.6.1
+
+# Deep Learning (Artificial Neural Network)
+# Pinned for Windows/Python 3.13 wheel compatibility
+tensorflow==2.20.0
+
+# Model persistence
+joblib>=1.4.0
+
+# Interactive notebook support
+jupyter>=1.0.0

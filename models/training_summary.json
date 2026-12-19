@@ -1,0 +1,95 @@
+{
+  "best_model": "ANN (Keras)",
+  "selection_metric": "Validation RMSE",
+  "decision_tree": {
+    "best_params": {
+      "max_depth": null,
+      "min_samples_leaf": 3,
+      "min_samples_split": 10
+    },
+    "unpruned_train_rmse": 0.0,
+    "unpruned_val_rmse": 93.08990873641403,
+    "unpruned_depth": 38,
+    "tuned_depth": 31,
+    "tuned_leaves": 2175
+  },
+  "ann": {
+    "best_config": {
+      "units": [
+        64,
+        32
+      ],
+      "dropout": 0.0,
+      "lr": 0.001,
+      "batch_size": 64
+    },
+    "epochs_ran": 80,
+    "input_dim": 63,
+    "total_params": 6209
+  },
+  "comparison_table": [
+    {
+      "Model": "Linear Regression",
+      "Split": "Train",
+      "MAE": 50.88,
+      "RMSE": 70.73,
+      "RMSLE": 1.0635
+    },
+    {
+      "Model": "Linear Regression",
+      "Split": "Validation",
+      "MAE": 99.13,
+      "RMSE": 123.38,
+      "RMSLE": 1.0065
+    },
+    {
+      "Model": "Linear Regression",
+      "Split": "Test",
+      "MAE": 89.85,
+      "RMSE": 121.08,
+      "RMSLE": 1.0191
+    },
+    {
+      "Model": "Decision Tree",
+      "Split": "Train",
+      "MAE": 16.06,
+      "RMSE": 27.26,
+      "RMSLE": 0.2424
+    },
+    {
+      "Model": "Decision Tree",
+      "Split": "Validation",
+      "MAE": 57.06,
+      "RMSE": 86.24,
+      "RMSLE": 0.3901
+    },
+    {
+      "Model": "Decision Tree",
+      "Split": "Test",
+      "MAE": 63.38,
+      "RMSE": 91.38,
+      "RMSLE": 0.532
+    },
+    {
+      "Model": "ANN (Keras)",
+      "Split": "Train",
+      "MAE": 19.06,
+      "RMSE": 30.21,
+      "RMSLE": 0.3922
+    },
+    {
+      "Model": "ANN (Keras)",
+      "Split": "Validation",
+      "MAE": 43.18,
+      "RMSE": 62.62,
+      "RMSLE": 0.4398
+    },
+    {
+      "Model": "ANN (Keras)",
+      "Split": "Test",
+      "MAE": 58.9,
+      "RMSE": 80.71,
+      "RMSLE": 0.6591
+    }
+  ]
+}
